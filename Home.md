@@ -1,3 +1,3 @@
 Welcome to the rn-checkbox-list wiki!
 
-[Props Details](Props.md)
+[Props Details](Props-Details.md)
