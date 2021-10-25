@@ -19,3 +19,4 @@ Default:
   },
 }
 ```
+NOTE: `text` style is available from v1.1.0. 
